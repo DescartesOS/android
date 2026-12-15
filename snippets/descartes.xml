@@ -57,7 +57,7 @@
 
   <project path="packages/apps/AppLocker" name="crdroidandroid/android_packages_apps_AppLocker" remote="crdroid" />
   <project path="packages/apps/Backgrounds" name="crdroidandroid/android_packages_apps_Backgrounds" remote="crdroid" />
-  <project path="packages/apps/ColumbusService" name="crdroidandroid/android_packages_apps_ColumbusService" remote="crdroid" />
+  <project path="packages/apps/ColumbusService" name="DescartesOS/android_packages_apps_ColumbusService" remote="descartes" />
   <project path="packages/apps/Atelier" name="DescartesOS/android_packages_apps_Atelier" remote="descartes" />
   <project path="packages/apps/LockStyles" name="DescartesOS/android_packages_apps_LockStyles" remote="descartes" />
   <project path="packages/apps/Sonora" name="DescartesOS/packages_apps_Sonora" remote="descartes" revision="refs/heads/main" />
